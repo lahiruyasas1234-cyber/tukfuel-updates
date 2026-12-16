@@ -1,7 +1,8 @@
-# TukFuel v1.2.6 (10)
+# TukFuel v1.2.9 (13)
 
-- Fix: floating quick icon drag no longer restricted after opening/closing popup
-- Concept D cockpit UI preserved
-- No data/DB/GPS/fuel/odometer logic changes
+- RESERVE/FUEL ON: one-tap auto-record (no mandatory odometer dialog)
+- UNDO LAST ACTION (20s window) restores previous state; events marked UNDONE (audit-safe)
+- Additive DB migration v3->v4 (undone markers) preserves existing data
+- No odometer invention; GPS distance kept separate
 
-SHA256: d23e73187b8e88e765666b9fd5c637f604a3d173dace4d248e7a544fd9c16311
+SHA256: b1615629e7de7122c61723dcd499b3f1a8d0a84422397a1accfe776a533f4631

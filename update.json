@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.6",
+  "versionCode": 13,
+  "versionName": "1.2.9",
   "packageId": "com.tukfuel.app",
-  "sha256": "d23e73187b8e88e765666b9fd5c637f604a3d173dace4d248e7a544fd9c16311",
-  "size": 6931149,
+  "sha256": "b1615629e7de7122c61723dcd499b3f1a8d0a84422397a1accfe776a533f4631",
+  "size": 6957945,
   "fileName": "TukFuelApp-debug.apk",
-  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.2.6/TukFuelApp-debug.apk",
-  "notes": "v1.2.6: fix floating icon drag boundary after popup close (Concept D preserved)"
+  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.2.9/TukFuelApp-debug.apk",
+  "notes": "v1.2.9: one-tap auto Reserve/Fuel On + 20s UNDO, data-safe audit markers"
 }
