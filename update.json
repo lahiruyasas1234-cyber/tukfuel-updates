@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.3",
+  "versionCode": 8,
+  "versionName": "1.2.4",
   "packageId": "com.tukfuel.app",
-  "sha256": "3dd581ad75a1a277970962fe6034fbc0f39f1f5a186030aa8eafe227cb6d4971",
-  "size": 6920697,
+  "sha256": "98d9f4617944a8916e77f8714553c7b9552a252146cc0ad99d344e0652513a77",
+  "size": 6931244,
   "fileName": "TukFuelApp-debug.apk",
-  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.2.3/TukFuelApp-debug.apk",
-  "notes": "v1.2.3: public HTTPS updates, reachable Update & System Health, offline-first core"
+  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.2.4/TukFuelApp-debug.apk",
+  "notes": "v1.2.4: draggable quick menu, floating button customization, grouped menu, offline-first preserved"
 }
