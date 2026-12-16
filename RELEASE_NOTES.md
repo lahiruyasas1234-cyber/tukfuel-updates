@@ -1,7 +1,7 @@
-# TukFuel v1.2.5 (9)
+# TukFuel v1.2.6 (10)
 
-- Concept D Futuristic Digital Vehicle Cockpit UI
-- Floating quick access + settings customization preserved
-- Offline-first fuel/GPS/odometer preserved
+- Fix: floating quick icon drag no longer restricted after opening/closing popup
+- Concept D cockpit UI preserved
+- No data/DB/GPS/fuel/odometer logic changes
 
-SHA256: 8463d97fdc433df61ce0b5ee020dedd6ceb8ef2506891a60c063114849e370c1
+SHA256: d23e73187b8e88e765666b9fd5c637f604a3d173dace4d248e7a544fd9c16311

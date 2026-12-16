@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.5",
+  "versionCode": 10,
+  "versionName": "1.2.6",
   "packageId": "com.tukfuel.app",
-  "sha256": "8463d97fdc433df61ce0b5ee020dedd6ceb8ef2506891a60c063114849e370c1",
-  "size": 6931049,
+  "sha256": "d23e73187b8e88e765666b9fd5c637f604a3d173dace4d248e7a544fd9c16311",
+  "size": 6931149,
   "fileName": "TukFuelApp-debug.apk",
-  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.2.5/TukFuelApp-debug.apk",
-  "notes": "v1.2.5: Concept D cockpit UI redesign, offline-first preserved"
+  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.2.6/TukFuelApp-debug.apk",
+  "notes": "v1.2.6: fix floating icon drag boundary after popup close (Concept D preserved)"
 }
