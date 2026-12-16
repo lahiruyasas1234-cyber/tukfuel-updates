@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.4",
+  "versionCode": 9,
+  "versionName": "1.2.5",
   "packageId": "com.tukfuel.app",
-  "sha256": "98d9f4617944a8916e77f8714553c7b9552a252146cc0ad99d344e0652513a77",
-  "size": 6931244,
+  "sha256": "8463d97fdc433df61ce0b5ee020dedd6ceb8ef2506891a60c063114849e370c1",
+  "size": 6931049,
   "fileName": "TukFuelApp-debug.apk",
-  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.2.4/TukFuelApp-debug.apk",
-  "notes": "v1.2.4: draggable quick menu, floating button customization, grouped menu, offline-first preserved"
+  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.2.5/TukFuelApp-debug.apk",
+  "notes": "v1.2.5: Concept D cockpit UI redesign, offline-first preserved"
 }

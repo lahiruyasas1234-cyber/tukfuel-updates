@@ -1,8 +1,7 @@
-# TukFuel v1.2.4 (8)
+# TukFuel v1.2.5 (9)
 
-- Draggable persistent quick menu
-- Floating button customization (size/icon/emoji/transparency/reset)
-- Grouped collapsible menu
-- Existing update/diagnostics/history features preserved
+- Concept D Futuristic Digital Vehicle Cockpit UI
+- Floating quick access + settings customization preserved
+- Offline-first fuel/GPS/odometer preserved
 
-SHA256: 98d9f4617944a8916e77f8714553c7b9552a252146cc0ad99d344e0652513a77
+SHA256: 8463d97fdc433df61ce0b5ee020dedd6ceb8ef2506891a60c063114849e370c1
