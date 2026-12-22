@@ -1,10 +1,10 @@
 ﻿{
-  "versionCode": 15,
-  "versionName": "1.4.0",
+  "versionCode": 16,
+  "versionName": "1.4.1",
   "packageId": "com.tukfuel.app",
-  "sha256": "1c96c87a8d5d4ddd3eeb2c2dd7b1d08d238e29519e739a5fc0af3713a2abdb10",
-  "size": 7196212,
+  "sha256": "d367bc548c251cf660784f06f19daaf809bfd4ebc8c75259b1af00f0a4fc4502",
+  "size": 7197796,
   "fileName": "TukFuelApp-debug.apk",
-  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.4.0/TukFuelApp-debug.apk",
-  "notes": "v1.4.0: complete driver-first UX/UI redesign (Home/History/Fuel/More), expandable Morning Check & Edit panel, preserved all v1.3.0 fuel/correction/price/lock/undo features; same package/signing and additive DB v5 (no data wipe). Real-device E2E not available in build environment."
+  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.4.1/TukFuelApp-debug.apk",
+  "notes": "v1.4.1: fixes confirmed Android 13 (Xiaomi Redmi Note 10 / M2101K6G, SDK 33) startup crash (BottomNavigationView inflate / Material theme color resource resolution) and adds compatibility improvements (API 21-safe ripple handling). Same package/signing/DB v5; no data wipe. Broader OEM/Android-version compatibility not yet fully verified."
 }

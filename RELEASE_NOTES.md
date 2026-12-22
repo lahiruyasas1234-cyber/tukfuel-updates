@@ -1,11 +1,10 @@
-﻿# TukFuel v1.4.0 (15)
+﻿# TukFuel v1.4.1 (16)
 
-- Complete driver-first UX/UI redesign (not just recolor): Home, History, Fuel, More tabs with expandable Morning Check & Edit bottom panel.
-- Home keeps key status visible: estimated range, estimated fuel left (estimate), verified/manual/GPS efficiency basis, today's GPS vs actual distance (GPS preserved separately), GPS speed/tracking/fix age, Driving Mode status.
-- Large RESERVE + FUEL ON controls and immediate UNDO remain on Home; secondary screens stay behind guarded navigation.
-- Preserved v1.3.0 features/data: Morning Check & audited corrections, previous/current/historical RESERVE correction, refill records/litres, verified km/L, range/fuel-left estimates, Sri Lankan fuel prices + offline cache + cost estimates, Driving Mode movement lock (exact safe-stop message), floating icon/popup, Sinhala/English, km/L+MPG, snooze/reserve warning, updates/system health, audit trail, DB records.
-- Same package/signing identity (`com.tukfuel.app`, debug signer unchanged); additive Room DB v5 unchanged (no data wipe, no uninstall required).
-- Verification: 35/35 unit tests pass (offline), 60/60 static UI-contract checks pass, offline DB migration verification pass, static HTML previews rendered. Real Android device/emulator E2E was NOT available in this environment.
+- Fixes a confirmed real-device startup crash on Xiaomi Redmi Note 10 (M2101K6G, Android 13 / SDK 33) in v1.4.0: `BottomNavigationView` inflation failed with `Resources$NotFoundException: Resource ID #0x0` (Material `NavigationBarMenuView.createDefaultColorStateList`) because `android:textColorSecondary` was a literal color; fixed by using proper color-resource references.
+- Compatibility improvement: replaced API-23-only `android:foreground` ripple usage on clickable LinearLayouts with ripple drawable backgrounds (minSdk 21 safe).
+- Preserves all TukFuel features and existing user data (same `com.tukfuel.app` package/signing identity, additive Room DB v5 unchanged, no uninstall/data clear).
+- Verification: 35/35 unit tests pass (offline), 60/60 static UI-contract checks pass, real Xiaomi Android 13 install-over-v1.4.0 + launch/navigation/background-foreground/cold-launch smoke passed; DB records remained intact after upgrade.
+- Broader OEM/Android-version compatibility is not yet fully verified (only Xiaomi M2101K6G / Android 13 SDK 33 was real-device tested).
 
-SHA256: 1c96c87a8d5d4ddd3eeb2c2dd7b1d08d238e29519e739a5fc0af3713a2abdb10
-Size: 7196212 bytes
+SHA256: d367bc548c251cf660784f06f19daaf809bfd4ebc8c75259b1af00f0a4fc4502
+Size: 7197796 bytes
