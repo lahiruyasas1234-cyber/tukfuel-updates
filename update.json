@@ -1,10 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "1.2.9",
+  "versionCode": 14,
+  "versionName": "1.3.0",
   "packageId": "com.tukfuel.app",
-  "sha256": "b1615629e7de7122c61723dcd499b3f1a8d0a84422397a1accfe776a533f4631",
-  "size": 6957945,
+  "sha256": "9c4a70266d27079927b05083f25d78f4178ad08034ea0410eae5d6186271a6f2",
+  "size": 7158860,
   "fileName": "TukFuelApp-debug.apk",
-  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.2.9/TukFuelApp-debug.apk",
-  "notes": "v1.2.9: one-tap auto Reserve/Fuel On + 20s UNDO, data-safe audit markers"
+  "apkUrl": "https://github.com/lahiruyasas1234-cyber/tukfuel-updates/releases/download/v1.3.0/TukFuelApp-debug.apk",
+  "notes": "v1.3.0: driver-first home + morning check & audited corrections, verified km/L & range estimates, official Sri Lankan fuel price (cached/labelled), Driving Mode movement lock, additive DB v5 migration with pre-migration backup"
 }
