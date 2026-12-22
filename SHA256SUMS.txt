@@ -1,1 +1,1 @@
-9c4a70266d27079927b05083f25d78f4178ad08034ea0410eae5d6186271a6f2  TukFuelApp-debug.apk
+1c96c87a8d5d4ddd3eeb2c2dd7b1d08d238e29519e739a5fc0af3713a2abdb10  TukFuelApp-debug.apk

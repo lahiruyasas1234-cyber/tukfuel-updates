@@ -1,12 +1,11 @@
-# TukFuel v1.3.0 (14)
+﻿# TukFuel v1.4.0 (15)
 
-- Driver Home is now the start screen: estimated range, efficiency basis, today's GPS vs actual distance, morning check.
-- Morning Check & Edit: today's actual distance (GPS kept separately), previous RESERVE odometer, latest refill litres, manual km/L override.
-- Corrections & Audit: current odometer, previous/historical RESERVE, refill quantity/records, delayed entries with real dates, GPS vs actual cycle distance, audit trail; originals retained and dependent stats recalculated.
-- Fuel intelligence: verified km/L only from actual odometer + litres; GPS-only/legacy/manual labelled separately; range from remaining-litres estimate using verified/manual efficiency; unclear data labelled unavailable.
-- Sri Lankan fuel price: official Ceypetco endpoint (primary) + Lanka IOC page (best-effort, nothing invented), offline cache, STALE label after 24h, manual correction, cost per km / trip / refill estimates.
-- Driving Mode: movement via GPS speed locks Dashboard and all secondary screens (including floating OPEN DASHBOARD and taps); exact message shown; unlock only after 60s of confirmed stationary reliable GPS; unreliable/stale/missing GPS never unlocks.
-- Additive Room v4->v5 migration with pre-migration database backup retained; no data deleted; package/version kept as com.tukfuel.app.
+- Complete driver-first UX/UI redesign (not just recolor): Home, History, Fuel, More tabs with expandable Morning Check & Edit bottom panel.
+- Home keeps key status visible: estimated range, estimated fuel left (estimate), verified/manual/GPS efficiency basis, today's GPS vs actual distance (GPS preserved separately), GPS speed/tracking/fix age, Driving Mode status.
+- Large RESERVE + FUEL ON controls and immediate UNDO remain on Home; secondary screens stay behind guarded navigation.
+- Preserved v1.3.0 features/data: Morning Check & audited corrections, previous/current/historical RESERVE correction, refill records/litres, verified km/L, range/fuel-left estimates, Sri Lankan fuel prices + offline cache + cost estimates, Driving Mode movement lock (exact safe-stop message), floating icon/popup, Sinhala/English, km/L+MPG, snooze/reserve warning, updates/system health, audit trail, DB records.
+- Same package/signing identity (`com.tukfuel.app`, debug signer unchanged); additive Room DB v5 unchanged (no data wipe, no uninstall required).
+- Verification: 35/35 unit tests pass (offline), 60/60 static UI-contract checks pass, offline DB migration verification pass, static HTML previews rendered. Real Android device/emulator E2E was NOT available in this environment.
 
-SHA256: 9c4a70266d27079927b05083f25d78f4178ad08034ea0410eae5d6186271a6f2
-Size: 7158860 bytes
+SHA256: 1c96c87a8d5d4ddd3eeb2c2dd7b1d08d238e29519e739a5fc0af3713a2abdb10
+Size: 7196212 bytes
